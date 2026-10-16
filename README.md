@@ -24,7 +24,6 @@ tooling:     podman, aws, git, linux, bash
 
 ###  What I'm Up To
 
-* Designing security architecture at Goip — Rust secrets vault, Go identity service, custom Linux distro
 * Shipping a live education platform at Tanga Academie — React web, Node.js API, MongoDB, Flutter iOS/Android
 * Automating the boring stuff with clean shell scripts
 * Writing fast, zero-bloat tools in Rust & Go
