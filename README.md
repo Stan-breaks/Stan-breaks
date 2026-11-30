@@ -2,7 +2,7 @@
 
 ```sh
 > software_engineer --focus backend systems, low-level code, mobile, and terminal UX
-> role             --systems engineer @ goip · full-stack @ tanga academie
+> role             --currently unemployed
 > status           --graduated  (BSc Computer Science, ANU 2025)
 ```
 
