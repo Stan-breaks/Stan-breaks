@@ -24,7 +24,7 @@ tooling:     podman, aws, git, linux, bash
 
 ###  What I'm Up To
 
-* Shipping a live education platform at Tanga Academie — React web, Node.js API, MongoDB, Flutter iOS/Android
+* Working on afyatech.app
 * Automating the boring stuff with clean shell scripts
 * Writing fast, zero-bloat tools in Rust & Go
 * Keeping my dotfiles simple and sharp
