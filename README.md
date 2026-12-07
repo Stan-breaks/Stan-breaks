@@ -26,7 +26,6 @@ tooling:     podman, aws, git, linux, bash
 
 * Working on afyatech.app
 * Automating the boring stuff with clean shell scripts
-* Writing fast, zero-bloat tools in Rust & Go
 * Keeping my dotfiles simple and sharp
 
 ---
